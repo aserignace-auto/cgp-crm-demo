@@ -23,6 +23,8 @@
 # misc
 .DS_Store
 *.pem
+.dev-output.log
+_verify_screenshots/
 
 # debug
 npm-debug.log*
